@@ -23,4 +23,8 @@ A complete, sell-ready luxury website for a mulberry silk sleepwear cut and sewn
 
 ## Notes
 
-Prices, statistics and client words are sample content for demonstration and should be replaced with the owner real details before launch.
+Prices, statistics and client words are sample content for demonstration and should be replaced with the owner's real details before launch.
+
+## Edition II
+
+The second edition adds a compare studio for viewing up to three pieces side by side, a saved pieces drawer fed by the wishlist hearts, a recently viewed rail, and persistence, so the bag, saved pieces and recent views survive a page reload on the same device. The bag gains a hand-written gift note field and a preferred delivery date, the configurator total can be shown in pounds, US dollars, euros or Indian rupees at an indicative rate, quick-view photographs zoom on tap, card photographs open the quick view, and keyboard shortcuts focus search with the slash key and open the bag with the B key. Toast messages confirm every save, compare and bag action.

@@ -117,6 +117,56 @@ footer .wordmark{color:var(--bg);font-size:clamp(30px,6vw,64px)}
  section{padding:7vh 5vw}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* edition-ii-2026-12-30 */
+html,body{overflow-x:clip}
+.card{position:relative}
+.card .ph img{cursor:zoom-in}
+.cmpbtn{position:absolute;top:14px;left:14px;z-index:3;border:1px solid #0003;background:#fffdf8e6;color:var(--ink);border-radius:999px;padding:10px 14px;cursor:pointer;font:700 10px Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;transition:.3s}
+.cmpbtn.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+#cmptray{position:fixed;left:50%;bottom:24px;transform:translate(-50%,24px);z-index:75;background:var(--ink);color:var(--bg);border-radius:999px;padding:10px 12px 10px 22px;display:flex;gap:14px;align-items:center;box-shadow:0 24px 50px #0007;opacity:0;pointer-events:none;transition:.4s;max-width:94vw;font:12px Helvetica,Arial,sans-serif;letter-spacing:.06em}
+#cmptray.on{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+#cmptray b{white-space:nowrap}
+#cmptray button{border:0;border-radius:999px;padding:11px 18px;cursor:pointer;font:700 11px Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+#cmpgo{background:var(--acc);color:#fff}
+#cmpclear{background:transparent;color:var(--bg);border:1px solid #fff5}
+#cmpmodal{position:fixed;inset:0;z-index:85;display:none;place-items:center;padding:16px;background:#000a}
+#cmpmodal.open{display:grid}
+#cmpmodal .cmpbox{background:var(--bg);color:var(--ink);border-radius:26px;width:min(1080px,100%);max-height:92dvh;overflow:auto;padding:34px;position:relative;box-shadow:0 40px 90px #0007}
+#cmpmodal h2{font-size:clamp(28px,4vw,44px);margin:8px 0 24px}
+.cmpgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cmpcol{border:1px solid #0002;border-radius:20px;overflow:hidden;background:#fff7;display:flex;flex-direction:column}
+.cmpcol img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.cmpcol .cbd{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cmpcol h3{font-size:22px;font-weight:400}
+.cmpcol p{line-height:1.6;opacity:.82;font-size:14px;flex:1}
+#cmpclose{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid #0003;background:transparent;cursor:pointer;font-size:16px;color:var(--ink)}
+#saveddrawer{position:fixed;top:0;left:0;height:100dvh;width:min(430px,94vw);background:var(--bg);color:var(--ink);z-index:72;transform:translateX(-105%);transition:transform .45s cubic-bezier(.2,.8,.2,1);padding:28px;overflow:auto;box-shadow:30px 0 70px #0004}
+#saveddrawer.on{transform:none}
+#saveddrawer .line img{width:62px;height:62px;object-fit:cover;border-radius:12px}
+#toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:95;background:var(--ink);color:var(--bg);border-radius:999px;padding:13px 22px;font:12px Helvetica,Arial,sans-serif;letter-spacing:.05em;box-shadow:0 20px 44px #0006;opacity:0;pointer-events:none;transition:.35s;max-width:92vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#recent{display:none}
+#recent.on{display:block}
+.recentrail{display:flex;gap:16px;overflow-x:auto;padding:22px 2px 8px;scrollbar-width:none}
+.recentrail::-webkit-scrollbar{display:none}
+.recentcard{flex:0 0 190px;border:1px solid #0002;border-radius:18px;overflow:hidden;background:#fff7;cursor:pointer;text-align:left;padding:0;color:var(--ink);font-family:Georgia,serif;transition:.3s}
+.recentcard:hover{transform:translateY(-4px);box-shadow:0 22px 44px #0002}
+.recentcard img{width:100%;height:118px;object-fit:cover;display:block}
+.recentcard .rb{padding:14px 16px}
+.recentcard b{font-weight:400;font-size:16px;display:block;line-height:1.35}
+.recentcard span{font:700 12px Helvetica,Arial,sans-serif;color:var(--acc);display:block;margin-top:6px}
+#qimg{transition:transform .5s ease;cursor:zoom-in}
+#qimg.zoomed{transform:scale(1.7);cursor:zoom-out}
+.giftbox{border:1px solid #0002;border-radius:16px;padding:18px;margin-top:20px;background:#fff7}
+.giftbox label{font:700 11px Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:10px}
+.giftbox textarea{width:100%;border:1px solid #0003;border-radius:12px;padding:12px;background:#fff8;color:var(--ink);resize:vertical;min-height:64px}
+.giftbox input[type=date]{width:100%;border:1px solid #0003;border-radius:12px;padding:12px;background:#fff8;color:var(--ink);margin-top:12px}
+.currow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+.currow select{padding:12px 16px;border:1px solid #0003;border-radius:999px;background:#fff8;color:var(--ink)}
+#curmsg{font:13px Helvetica,Arial,sans-serif;opacity:.85}
+@media(max-width:820px){.cmpgrid{grid-template-columns:1fr}#cmpmodal .cmpbox{padding:24px 18px}#cmptray{bottom:92px;padding-left:16px;gap:8px}#toast{bottom:164px}}
+@media(prefers-reduced-motion:reduce){#cmptray,#toast,#saveddrawer,#qimg{transition:none}}
 </style></head><body>
 <div id="progress"></div>
 <div class="announce">The winter colours have arrived</div>
@@ -165,7 +215,7 @@ footer .wordmark{color:var(--bg);font-size:clamp(30px,6vw,64px)}
 <section class="reveal"><p class="eyebrow">Good to know</p><h2>Details, <em>answered.</em></h2><details><summary>How should silk be washed</summary><p>Cool hand wash or a gentle machine cycle in the wash bag we include, dried away from direct sun.</p></details><details><summary>Which size should I choose</summary><p>Silk relaxes with body heat, so choose your usual size. Between sizes, take the smaller.</p></details><details><summary>Can initials be embroidered</summary><p>Yes, hand embroidery on the cuff or pocket takes five working days.</p></details></section>
 </main>
 <footer><div class="wordmark">VELINA</div>
-<p class="sans" style="margin-top:14px;opacity:.8;max-width:44em;line-height:1.7">Mulberry silk sleepwear cut and sewn by hand. Prices and details are sample content for demonstration and should be replaced with the owner real details before launch.</p>
+<p class="sans" style="margin-top:14px;opacity:.8;max-width:44em;line-height:1.7">Mulberry silk sleepwear cut and sewn by hand. Prices and details are sample content for demonstration and should be replaced with the owner's real details before launch.</p>
 <form class="news" id="news" novalidate><input id="nemail" type="email" aria-label="Email for the newsletter" placeholder="Email for the seasonal letter">
 <button class="btn" type="submit">Join the list</button></form>
 <p class="sans" id="nmsg" style="margin-top:14px"></p></footer>
@@ -304,4 +354,222 @@ $('news').addEventListener('submit',e=>{e.preventDefault();const em=$('nemail').
   ?'Welcome to the list. The next letter arrives with the new season.'
   :'Please enter a valid email address.'});
 render();drawBag();
+</script><script>
+/* edition-ii-2026-12-30 */
+(function(){
+var announce=document.querySelector('.announce');
+if(announce&&announce.textContent.indexOf('Edition II')<0)announce.textContent=announce.textContent.trim()+' · Edition II';
+var toastEl=document.createElement('div');toastEl.id='toast';
+toastEl.setAttribute('aria-live','polite');toastEl.setAttribute('role','status');
+document.body.appendChild(toastEl);
+var toastTimer=null;
+function toast(msg){toastEl.textContent=msg;toastEl.classList.add('on');
+ clearTimeout(toastTimer);toastTimer=setTimeout(function(){toastEl.classList.remove('on')},2600)}
+
+/* persistence: bag, wishlist, recently viewed */
+var storeKey='edition2-'+document.title.split(' —')[0].toLowerCase().replace(/[^a-z0-9]+/g,'-');
+var recent=[];
+function save(){
+ try{localStorage.setItem(storeKey,JSON.stringify({bag:bag,wish:Array.from(wish),recent:recent}))}catch(e){}
+}
+function validIndex(i){return Number.isInteger(i)&&i>=0&&i<PRODUCTS.length}
+try{
+ var raw=localStorage.getItem(storeKey);
+ if(raw){var data=JSON.parse(raw);
+  if(data&&typeof data==='object'){
+   if(data.bag&&typeof data.bag==='object'){var clean={};
+    Object.keys(data.bag).forEach(function(k){var i=+k,q=Math.floor(+data.bag[k]);
+     if(validIndex(i)&&q>=1)clean[i]=Math.min(20,q)});
+    bag=clean;}
+   if(Array.isArray(data.wish))wish=new Set(data.wish.filter(validIndex));
+   if(Array.isArray(data.recent))recent=data.recent.filter(validIndex).slice(0,4);
+  }}
+}catch(e){bag={};wish=new Set();recent=[]}
+render();drawBag();
+var bagCountEl=document.querySelector('#bagcount');
+if(bagCountEl&&window.MutationObserver)new MutationObserver(save).observe(bagCountEl,{childList:true,characterData:true,subtree:true});
+
+/* compare studio: up to three pieces, side by side */
+var compare=[];
+var tray=document.createElement('div');tray.id='cmptray';
+tray.innerHTML='<b id="cmpnames"></b><button type="button" id="cmpgo">Compare</button><button type="button" id="cmpclear">Clear</button>';
+document.body.appendChild(tray);
+var cmpModal=document.createElement('div');cmpModal.id='cmpmodal';
+cmpModal.setAttribute('role','dialog');cmpModal.setAttribute('aria-label','Compare selected pieces');
+cmpModal.innerHTML='<div class="cmpbox"><button type="button" id="cmpclose" aria-label="Close comparison">✕</button><span class="tag">Compare studio</span><h2>Side by <em>side.</em></h2><div class="cmpgrid" id="cmpgrid"></div></div>';
+document.body.appendChild(cmpModal);
+function drawTray(){
+ tray.classList.toggle('on',compare.length>0);
+ var label=document.querySelector('#cmpnames');
+ label.textContent=compare.length+(compare.length===1?' piece':' pieces')+' selected';
+ label.title=compare.map(function(id){return PRODUCTS[id].name}).join(', ');
+ document.querySelectorAll('.cmpbtn').forEach(function(b){
+  var on=compare.indexOf(+b.dataset.cmp)>=0;
+  b.classList.toggle('on',on);b.textContent=on?'In compare':'Compare';
+  b.setAttribute('aria-pressed',on?'true':'false');
+ });
+}
+function toggleCompare(id){
+ var i=compare.indexOf(id);
+ if(i>=0){compare.splice(i,1);toast(PRODUCTS[id].name+' removed from compare')}
+ else if(compare.length>=3){toast('Compare holds three pieces. Remove one to add another.');return}
+ else{compare.push(id);toast(PRODUCTS[id].name+' added to compare ('+compare.length+' of 3)')}
+ drawTray();
+}
+function openCompare(){
+ if(compare.length<2){toast('Choose at least two pieces to compare side by side.');return}
+ document.querySelector('#cmpgrid').innerHTML=compare.map(function(id){var p=PRODUCTS[id];
+  return '<article class="cmpcol"><img src="'+p.img+'" alt="'+p.name+'"><div class="cbd"><span class="tag">'+p.cat+'</span><h3>'+p.name+'</h3><p>'+p.desc+'</p><span class="price">'+money(p.price)+'</span><button class="mini solid" type="button" data-cmpadd="'+id+'">Add to bag</button></div></article>';
+ }).join('');
+ document.querySelectorAll('[data-cmpadd]').forEach(function(b){b.onclick=function(){
+  var id=+b.dataset.cmpadd;bag[id]=(bag[id]||0)+1;drawBag();save();
+  toast(PRODUCTS[id].name+' added to your bag');
+ }});
+ cmpModal.classList.add('open');
+}
+document.querySelector('#cmpgo').addEventListener('click',openCompare);
+document.querySelector('#cmpclear').addEventListener('click',function(){compare=[];drawTray();toast('Compare cleared')});
+document.querySelector('#cmpclose').addEventListener('click',function(){cmpModal.classList.remove('open')});
+cmpModal.addEventListener('click',function(e){if(e.target.id==='cmpmodal')cmpModal.classList.remove('open')});
+
+/* decorate cards after every render: compare button + image opens quick view */
+var grid=document.getElementById('grid');
+function decorate(){
+ document.querySelectorAll('#grid .card').forEach(function(card){
+  var add=card.querySelector('[data-add]');if(!add)return;
+  var id=+add.dataset.add;
+  if(!card.querySelector('.cmpbtn')){
+   var b=document.createElement('button');b.type='button';b.className='cmpbtn';
+   b.dataset.cmp=id;b.textContent='Compare';b.setAttribute('aria-pressed','false');
+   b.setAttribute('aria-label','Compare '+PRODUCTS[id].name);
+   card.appendChild(b);
+  }
+  var img=card.querySelector('.ph img');
+  if(img&&!img.dataset.zoomBound){img.dataset.zoomBound='1';
+   img.title='Open quick view';
+   img.addEventListener('click',function(){openQuick(id);noteRecent(id)});
+  }
+ });
+ drawTray();
+}
+if(grid&&window.MutationObserver)new MutationObserver(decorate).observe(grid,{childList:true});
+decorate();
+document.addEventListener('click',function(e){
+ var c=e.target.closest?e.target.closest('[data-cmp]'):null;
+ if(c)toggleCompare(+c.dataset.cmp);
+ var w=e.target.closest?e.target.closest('[data-wish]'):null;
+ if(w)setTimeout(function(){save();drawSaved();
+  toast(wish.has(+w.dataset.wish)?PRODUCTS[+w.dataset.wish].name+' saved to your list':PRODUCTS[+w.dataset.wish].name+' removed from your list')},60);
+ var k=e.target.closest?e.target.closest('[data-quick]'):null;
+ if(k)noteRecent(+k.dataset.quick);
+});
+
+/* saved pieces drawer */
+var savedBtn=document.createElement('button');savedBtn.type='button';savedBtn.className='bagbtn';savedBtn.id='savedbtn';
+savedBtn.textContent='Saved (0)';
+var bagBtn=document.getElementById('bagbtn');
+if(bagBtn&&bagBtn.parentNode)bagBtn.parentNode.insertBefore(savedBtn,bagBtn);
+var savedDrawer=document.createElement('aside');savedDrawer.id='saveddrawer';
+savedDrawer.setAttribute('aria-label','Saved pieces');
+savedDrawer.innerHTML='<div class="row" style="margin:0"><h2 style="font-size:34px">Saved pieces</h2><button class="mini" id="closesaved" type="button">Close</button></div><div id="savedlines"></div>';
+document.body.appendChild(savedDrawer);
+function drawSaved(){
+ savedBtn.textContent='Saved ('+wish.size+')';
+ var ids=Array.from(wish);
+ document.querySelector('#savedlines').innerHTML=ids.length?ids.map(function(i){var p=PRODUCTS[i];
+  return '<div class="line"><img alt="'+p.name+'" src="'+p.img+'"><div style="flex:1"><b>'+p.name+'</b><div class="sans" style="font-size:13px;opacity:.75">'+money(p.price)+'</div></div><button class="mini solid" type="button" data-savedadd="'+i+'">Add to bag</button><button class="mini" type="button" data-savedremove="'+i+'">Remove</button></div>';
+ }).join(''):'<p class="sans" style="padding:18px 0;line-height:1.7">Nothing saved yet. Tap the heart on any piece and it will wait for you here.</p>';
+ document.querySelectorAll('[data-savedadd]').forEach(function(b){b.onclick=function(){
+  var id=+b.dataset.savedadd;bag[id]=(bag[id]||0)+1;drawBag();save();toast(PRODUCTS[id].name+' added to your bag')}});
+ document.querySelectorAll('[data-savedremove]').forEach(function(b){b.onclick=function(){
+  wish.delete(+b.dataset.savedremove);render();drawSaved();save();toast('Removed from your saved pieces')}});
+}
+savedBtn.addEventListener('click',function(){drawSaved();savedDrawer.classList.add('on');
+ document.getElementById('scrim').classList.add('on')});
+document.querySelector('#closesaved').addEventListener('click',function(){savedDrawer.classList.remove('on');
+ document.getElementById('scrim').classList.remove('on')});
+document.getElementById('scrim').addEventListener('click',function(){savedDrawer.classList.remove('on')});
+drawSaved();
+
+/* recently viewed rail */
+var recentSec=document.createElement('section');recentSec.id='recent';
+recentSec.innerHTML='<p class="eyebrow">Recently viewed</p><h2>Pick up where <em>you left off.</em></h2><div class="recentrail" id="recentrail"></div>';
+var collection=document.getElementById('collection');
+if(collection&&collection.parentNode)collection.parentNode.insertBefore(recentSec,collection.nextSibling);
+function drawRecent(){
+ recentSec.classList.toggle('on',recent.length>0);
+ document.querySelector('#recentrail').innerHTML=recent.map(function(i){var p=PRODUCTS[i];
+  return '<button type="button" class="recentcard" data-recent="'+i+'"><img alt="'+p.name+'" src="'+p.img+'"><span class="rb"><b>'+p.name+'</b><span>'+money(p.price)+'</span></span></button>';
+ }).join('');
+ document.querySelectorAll('[data-recent]').forEach(function(b){b.onclick=function(){
+  openQuick(+b.dataset.recent);noteRecent(+b.dataset.recent)}});
+}
+function noteRecent(id){
+ if(!validIndex(id))return;
+ recent=[id].concat(recent.filter(function(x){return x!==id})).slice(0,4);
+ drawRecent();save();
+}
+drawRecent();
+
+/* quick-view image zoom */
+var qimg=document.getElementById('qimg');
+if(qimg){qimg.title='Tap to zoom';
+ qimg.addEventListener('click',function(){qimg.classList.toggle('zoomed')});
+ ['qprev','qnext','qclose'].forEach(function(id){var el=document.getElementById(id);
+  if(el)el.addEventListener('click',function(){qimg.classList.remove('zoomed')})});
+}
+
+/* gift note + preferred delivery date inside the bag */
+var checkout=document.getElementById('checkout');
+if(checkout){
+ var gift=document.createElement('div');gift.className='giftbox';
+ gift.innerHTML='<label for="giftnote">Gift note, written by hand</label><textarea id="giftnote" maxlength="240" placeholder="A few words to tuck inside the parcel"></textarea><label for="giftdate" style="margin-top:16px">Preferred delivery date</label><input id="giftdate" type="date">';
+ checkout.parentNode.insertBefore(gift,checkout);
+ checkout.addEventListener('submit',function(){
+  setTimeout(function(){
+   var done=document.getElementById('cdone');
+   if(done&&done.style.display==='block'){
+    var note=document.getElementById('giftnote').value.trim();
+    var date=document.getElementById('giftdate').value;
+    var extra='';
+    if(note)extra+=' Your gift note will be written by hand and tucked inside.';
+    if(date)extra+=' We will aim to deliver on '+date+'.';
+    if(extra)done.textContent+=extra;
+   }
+  },80);
+ });
+}
+
+/* indicative currency converter for the configurator total */
+var csummary=document.getElementById('csummary');
+if(csummary){
+ var rates={GBP:[1,'£'],USD:[1.27,'$'],EUR:[1.17,'€'],INR:[107,'₹']};
+ var row=document.createElement('div');row.className='currow';
+ row.innerHTML='<label class="sans" for="curselect" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase">Show total in</label><select id="curselect" aria-label="Currency for the configurator total"><option value="GBP">Pounds</option><option value="USD">US dollars</option><option value="EUR">Euros</option><option value="INR">Indian rupees</option></select><span id="curmsg" aria-live="polite"></span>';
+ csummary.parentNode.insertBefore(row,csummary.nextSibling);
+ function convert(){
+  var cur=document.getElementById('curselect').value;
+  var totalEl=document.getElementById('ctotal');
+  var gbp=parseFloat((totalEl.textContent||'').replace(/[^0-9.]/g,''))||0;
+  var r=rates[cur];
+  document.getElementById('curmsg').textContent=cur==='GBP'
+   ?'Prices are shown in pounds throughout the site.'
+   :'About '+r[1]+Math.round(gbp*r[0]).toLocaleString('en-GB')+' at an indicative rate. The charged total stays in pounds.';
+ }
+ document.getElementById('curselect').addEventListener('change',convert);
+ var ctotal=document.getElementById('ctotal');
+ if(ctotal&&window.MutationObserver)new MutationObserver(convert).observe(ctotal,{childList:true,characterData:true,subtree:true});
+ convert();
+}
+
+/* keyboard shortcuts: slash focuses search, B opens the bag */
+document.addEventListener('keydown',function(e){
+ var tag=(e.target&&e.target.tagName)||'';
+ if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||e.metaKey||e.ctrlKey||e.altKey)return;
+ if(e.key==='/'){e.preventDefault();var q=document.getElementById('q');
+  if(q){q.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){q.focus()},350)}}
+ if(e.key==='b'||e.key==='B'){openBag()}
+ if(e.key==='Escape'){cmpModal.classList.remove('open');savedDrawer.classList.remove('on')}
+});
+})();
 </script></body></html>
